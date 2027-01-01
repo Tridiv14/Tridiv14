@@ -1,0 +1,120 @@
+{
+  "theme": {
+    "accent": "#FFC629",
+    "accent_shadow": "#C9560F"
+  },
+  "name": [
+    "Tridiv",
+    "Guder"
+  ],
+  "tagline": "I turn random ideas into real things.",
+  "projects": [
+    {
+      "slug": "spool",
+      "name": "Spool",
+      "url": "https://spool.co.in",
+      "desc": "Costing, stock and GST-ready invoicing for Indian 3D printing businesses. I'm the CTO.",
+      "made_of": "Live at spool.co.in",
+      "model": "spool"
+    },
+    {
+      "slug": "3c-studios",
+      "name": "3C Studios",
+      "url": null,
+      "desc": "My agency for software development and videography.",
+      "made_of": "Creativity, communication, coding",
+      "model": "camera"
+    },
+    {
+      "slug": "deepscan",
+      "name": "DeepScan",
+      "url": "https://github.com/Tridiv14/deepfake-detection-system",
+      "desc": "Upload an image or video, and it checks for deepfakes and writes up a report.",
+      "made_of": "React, Express, MySQL",
+      "model": "mask"
+    },
+    {
+      "slug": "attestation",
+      "name": "Identity Attestation",
+      "url": "https://github.com/Tridiv14/hacker-house-goa-task-3-final",
+      "desc": "Finds who a face belongs to online, then seals the evidence on a simulated blockchain.",
+      "made_of": "Python, InsightFace, Streamlit",
+      "model": "blocks"
+    },
+    {
+      "slug": "fraud-agent",
+      "name": "Fraud Agent",
+      "url": "https://github.com/Tridiv14/hackerhousetask4",
+      "desc": "An AI agent that traces card fraud through a transaction graph and drafts the report.",
+      "made_of": "LangGraph, TigerGraph, FastAPI",
+      "model": "graph"
+    },
+    {
+      "slug": "jarvis",
+      "name": "JARVIS",
+      "url": "https://github.com/Tridiv14/hhgoa-task-5",
+      "desc": "A desktop voice assistant that runs on a local LLM and can use your files and apps.",
+      "made_of": "Python, PySide6, Ollama",
+      "model": "robot"
+    }
+  ],
+  "also": [
+    "Autonomous LiDAR Car",
+    "ML Research",
+    "ML Experiments",
+    "Full-Stack Applications",
+    "Embedded Systems",
+    "Local AI / LLM Experiments"
+  ],
+  "vault": [],
+  "building": [
+    "AI",
+    "Machine Learning",
+    "Deep Learning",
+    "Research",
+    "Robotics",
+    "Computer Vision",
+    "Embedded Systems",
+    "Full-Stack",
+    "Autonomous Systems"
+  ],
+  "languages": [
+    "Python",
+    "C",
+    "C++",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "SQL"
+  ],
+  "exploring": [
+    "Linux",
+    "Kali Linux"
+  ],
+  "links": [
+    {
+      "slug": "pro",
+      "label": "Pro GitHub",
+      "url": "https://github.com/Tridiv-G",
+      "primary": true
+    },
+    {
+      "slug": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/tridiv-guder-907255412/",
+      "primary": false
+    },
+    {
+      "slug": "x",
+      "label": "X",
+      "url": "https://x.com/TridivGuder",
+      "primary": false
+    },
+    {
+      "slug": "spool",
+      "label": "Spool",
+      "url": "https://spool.co.in",
+      "primary": false
+    }
+  ]
+}
